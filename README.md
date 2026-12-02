@@ -9,10 +9,10 @@ Compiled and maintained by **[Clearule](https://clearules.com/en/)** — Bilingu
 - **Free 10-Point U.S. Import Compliance Self-Check**: https://clearules.com/en/tools/us-import-compliance-check/
 
 ## Dataset Files
-- `data/cbp-cross-rulings.csv` — Machine-readable CSV index (30 rulings)
+- `data/cbp-cross-rulings.csv` — Machine-readable CSV index (40 rulings)
 - `data/cbp-cross-rulings.json` — Full bilingual JSON records with English & Simplified Chinese summaries
 
-## Curated CBP CROSS Rulings Index (30 Entries)
+## Curated CBP CROSS Rulings Index (40 Entries)
 
 | Ruling # | Date | HTS Code | Category | Issue | Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -31,19 +31,19 @@ Compiled and maintained by **[Clearule](https://clearules.com/en/)** — Bilingu
 | [H316874](https://rulings.cbp.gov/search?term=H316874) | 2021-05-19 | 8537.10 / 8537.20 | Electrical & Machinery | Country of Origin / 301 | Medium-Voltage Switchgear Cabinets Assembled With Chinese Breakers and Relays |
 | [N314560](https://rulings.cbp.gov/search?term=N314560) | 2020-09-29 | 8507.60 | Electrical & Machinery | HS Classification | Lithium-Ion Energy Storage Battery Racks (BESS) With Built-In BMS |
 | [H309112](https://rulings.cbp.gov/search?term=H309112) | 2020-04-14 | 7604.29 / 7610.90 | Electrical & Machinery | HS Classification / AD-CVD | Aluminum Extrusions and Mounting Rails: Scope Overlap With AD/CVD Orders |
-| [N325011](https://rulings.cbp.gov/search?term=N325011) | 2022-04-08 | 8518.30 | Consumer Electronics | HS Classification | True Wireless Bluetooth Earbuds With Charging Case (TWS): Composite Set Classification |
-| [H302801](https://rulings.cbp.gov/search?term=H302801) | 2019-07-08 | 8471.30 / 8517.62 | Consumer Electronics | Country of Origin / 301 | Network Routers & IoT Gateways: Firmware Downloading Alone Does Not Change Origin |
+| [N325011](https://rulings.cbp.gov/search?term=N325011) | 2022-04-08 | 8518.40 | Consumer Electronics | HS Classification | True Wireless Bluetooth Earbuds With Charging Case (TWS): Composite Set Classification |
+| [H302801](https://rulings.cbp.gov/search?term=H302801) | 2019-07-08 | 8471.40 / 8517.62 | Consumer Electronics | Country of Origin / 301 | Network Routers & IoT Gateways: Firmware Downloading Alone Does Not Change Origin |
 | [N327419](https://rulings.cbp.gov/search?term=N327419) | 2022-08-18 | 8504.40 | Consumer Electronics | HS Classification | GaN Fast Chargers & USB-C Power Adapters: Static Converters Under 8504.40 |
 | [N315902](https://rulings.cbp.gov/search?term=N315902) | 2020-11-24 | 8525.89 | Consumer Electronics | HS Classification | Smart Wi-Fi Home Security Cameras & Dash Cams: Digital Camera Subheadings |
 | [H298431](https://rulings.cbp.gov/search?term=H298431) | 2019-03-22 | 8509.80 | Consumer Electronics | Customs Valuation | Brand Licensing Royalties Paid on Smart Home Appliances: When Dutiable Under 19 U.S.C. § 1401a |
 | [N318340](https://rulings.cbp.gov/search?term=N318340) | 2021-04-06 | 7116.10 | Jewelry & Consumer Goods | HS Classification | Cultured Freshwater Pearl Necklaces With 925 Silver Clasp: Natural/Cultured Pearl Priority |
 | [N320115](https://rulings.cbp.gov/search?term=N320115) | 2021-07-14 | 7117.19 | Jewelry & Consumer Goods | HS Classification / CPSC | Fashion Imitation Jewelry (Brass / Stainless Steel): Valued Over vs. Under 20 Cents Per Dozen |
 | [N326880](https://rulings.cbp.gov/search?term=N326880) | 2022-07-12 | 3924.10 / 7323.93 | Jewelry & Consumer Goods | HS Classification / FDA | Insulated Stainless Steel Tumblers & Silicone Kitchen Goods: Heading Selection & FDA Contact Rules |
-| [N313209](https://rulings.cbp.gov/search?term=N313209) | 2020-07-30 | 9503.00 | Jewelry & Consumer Goods | HS Classification / CPSC | Plush Keychains & Collectible Figurines: Toy (9503) vs. Decorative Article Classification |
+| [N313209](https://rulings.cbp.gov/search?term=N313209) | 2020-07-40 | 9503.00 | Jewelry & Consumer Goods | HS Classification / CPSC | Plush Keychains & Collectible Figurines: Toy (9503) vs. Decorative Article Classification |
 | [N324102](https://rulings.cbp.gov/search?term=N324102) | 2022-02-24 | 3304.99 | Jewelry & Consumer Goods | HS Classification / FDA | Skincare Serums & Cosmetic Sets: Cosmetic vs. OTC Drug Claims Trigger Separate FDA Rules |
-| [N319004](https://rulings.cbp.gov/search?term=N319004) | 2021-05-11 | 6110.20 / 6110.30 | Textiles & Apparel | HS Classification | Cotton-Polyester Blended Hoodies & Pullovers: Chief Weight Fiber Controls Duty Rate |
+| [N319004](https://rulings.cbp.gov/search?term=N319004) | 2021-05-11 | 6110.20 / 6110.40 | Textiles & Apparel | HS Classification | Cotton-Polyester Blended Hoodies & Pullovers: Chief Weight Fiber Controls Duty Rate |
 | [H318455](https://rulings.cbp.gov/search?term=H318455) | 2021-08-03 | 6302.21 / 6302.31 | Textiles & Apparel | Country of Origin / UFLPA | Cotton Bed Linen & Home Textiles: Fabric-Forming Country Controls Origin Under 19 C.F.R. § 102.21 |
-| [N322610](https://rulings.cbp.gov/search?term=N322610) | 2021-11-30 | 6402.99 / 6404.11 | Textiles & Apparel | HS Classification | Athletic Sneakers & Casual Footwear: Upper & Outer Sole External Surface Area Rules |
+| [N322610](https://rulings.cbp.gov/search?term=N322610) | 2021-11-40 | 6402.99 / 6404.11 | Textiles & Apparel | HS Classification | Athletic Sneakers & Casual Footwear: Upper & Outer Sole External Surface Area Rules |
 | [H310294](https://rulings.cbp.gov/search?term=H310294) | 2020-05-12 | 4202.92 | Textiles & Apparel | Country of Origin / 301 | Backpacks & Travel Bags Sewn in Third Country From Cut Chinese Fabric Panels |
 | [H295108](https://rulings.cbp.gov/search?term=H295108) | 2018-09-18 | 8708.99 | Electrical & Machinery | Customs Valuation / First Sale | First Sale for Export Valuation Rule: Multi-Tier Factory -> Hong Kong Trader -> U.S. Importer |
 
