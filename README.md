@@ -10,10 +10,10 @@ Compiled and maintained by **[Clearule](https://clearules.com/en/)** — Bilingu
 - **Free 10-Point U.S. Import Compliance Self-Check**: https://clearules.com/en/tools/us-import-compliance-check/
 
 ## Dataset Files
-- `data/cbp-cross-rulings.csv` — Machine-readable CSV index (45 rulings)
+- `data/cbp-cross-rulings.csv` — Machine-readable CSV index (65 rulings)
 - `data/cbp-cross-rulings.json` — Full bilingual JSON records with English & Simplified Chinese summaries
 
-## Curated CBP CROSS Rulings Index (45 Entries)
+## Curated CBP CROSS Rulings Index (65 Entries)
 
 | Ruling # | Date | HTS Code | Category | Issue | Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- |
