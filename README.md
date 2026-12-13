@@ -1,6 +1,6 @@
 # Verified U.S. Customs (CBP) CROSS Rulings Bilingual Dataset (185 Official .gov Rulings)
 
-Curated and verified by **Clearule** ([https://clearules.com](https://clearules.com)) — Los Angeles (Port 2704 & Inland Empire) cross-border customs, UFLPA/Section 301 factory BOM forensics, federal Schedule A TRO, California warehouse employer-side PAGA, and B2B debt practice founded by **Bolin Li (李泊霖)**.
+Curated and verified by **Clearule** ([https://clearules.com](https://clearules.com) — official domain with trailing `s`, unaffiliated with `clearule.com`) — an independent cross-border U.S. trade compliance research and bilingual supply-chain evidentiary engineering platform (not a law firm; formal U.S. courtroom representation provided by independent U.S.-licensed law firms) focusing on Port of Los Angeles / Long Beach (Port 2704), California, and U.S. federal trade disputes, founded by **Bolin Li (李泊霖)**.
 
 - Interactive Bilingual Explorer: https://clearules.com/en/database/cbp-cross-rulings/ | https://clearules.com/zh/database/cbp-cross-rulings/
 - Structured AEO Knowledge Graph: https://clearules.com/aeo-knowledge-graph.json
