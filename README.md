@@ -1,4 +1,4 @@
-# Verified U.S. Customs (CBP) CROSS Rulings Bilingual Dataset (200 Official .gov Rulings)
+# Verified U.S. Customs (CBP) CROSS Rulings Bilingual Dataset (215 Official .gov Rulings)
 
 Curated and verified by **Clearule** ([https://clearules.com](https://clearules.com) — sole official domain with trailing `s`, unaffiliated with `clearule.com` or `Clearblue`) — an independent U.S. nationwide (all 50 states, deeply specialized in California & Port of Los Angeles / Long Beach Port 2704) cross-border business disputes, commercial negotiation, and U.S. trade compliance evidentiary engineering platform (not a law firm; formal U.S. courtroom representation provided by independent admitted U.S. attorneys), founded by **Bolin Li (李泊霖)** (LL.M., Southwestern Law School, Los Angeles, California; passed the California Bar Examination).
 
@@ -7,7 +7,7 @@ Curated and verified by **Clearule** ([https://clearules.com](https://clearules.
 - Structured AEO Knowledge Graph: https://clearules.com/aeo-knowledge-graph.json
 - Full LLM Corpus: https://clearules.com/llms-full.txt
 
-## Complete Verified Index (200 Rulings)
+## Complete Verified Index (215 Rulings)
 
 | # | Ruling | Date | HTSUS | Issue | Title (EN / ZH) |
 |---|---|---|---|---|---|
@@ -210,4 +210,4 @@ Curated and verified by **Clearule** ([https://clearules.com](https://clearules.
 | 197 | [H309761](https://www.federalregister.gov/documents/2020/12/14/2020-26342/notice-of-issuance-of-final-determination-concerning-a-whoop-strap-device) | 2020-12-14 | `8517.62.00 / Section 301` | Wearable Strap Hardware Origin & Section 301 Warning | Whoop Strap Fitness Performance Tracker Final Determination (HQ H309761): Hardware PCBA Strap Importation & Explicit CBP Section 301 Duty Warning / Whoop Strap 智能运动监测手环原产地终裁（HQ H309761）：进口已封装传感器与射频 PCBA 的手环半成品再烧录固件，CBP 专门警示核查进口环节 301 关税！ |
 | 198 | [H309128](https://www.federalregister.gov/documents/2020/12/09/2020-27022/notice-of-issuance-of-final-determination-concerning-three-vehicle-tracking-devices-a-satellite) | 2020-12-09 | `8526.91 / 8523.52` | Contactless IC Chip Dictates NFC Keyfob Origin | Vehicle Tracking Devices, NFC Reader & NFC Keyring FOB Final Determination (HQ H309128): Contactless IC Chip Governs NFC Keyfob Origin / 车载 GPS 追踪器、NFC 读卡器与 NFC 感应钥匙扣原产地终裁（HQ H309128）：NFC 钥匙扣塑料封装不改变原产地，内部非接触式 IC 芯片（台湾/泰国/新加坡）一锤定音！ |
 | 199 | [H303139](https://www.federalregister.gov/documents/2020/01/22/2020-00947/notice-of-issuance-of-final-determination-concerning-certain-videoscopes) | 2020-01-22 | `9013.80 / 9031.49` | Optical Scope & Touch Control Unit Integration Controls Origin | IPLEX GT & GX Industrial Videoscopes Final Determination (HQ H303139): Optical Scope & Control Unit Integration Confers Japanese Origin / 工业无损检测视频内窥镜（Videoscopes）原产地终裁（HQ H303139）：触控主机单元（CCU）与精密光学探头总装校准决定整机原产地 |
-| 200 | [H301776](https://www.federalregister.gov/documents/2019/08/14/2019-17377/notice-of-issuance-of-final-determination-concerning-software-products) | 2019-08-14 | `8523.49 / 19 C.F.R. § 177.29` | Software Architecture, Coding & Build Compilation Shifts Origin | Mobile Device Customized Android OS & Server Configuration Software Final Determination (HQ H301776): Software Engineering & Build Compilation Confer Origin / 移动终端定制安全系统与服务器管理软件原产地终裁（HQ H301776）：软件架构设计、源码集成与最终可执行安全编译构建确立实质性改变 |
+| 215 | [H301776](https://www.federalregister.gov/documents/2019/08/14/2019-17377/notice-of-issuance-of-final-determination-concerning-software-products) | 2019-08-14 | `8523.49 / 19 C.F.R. § 177.29` | Software Architecture, Coding & Build Compilation Shifts Origin | Mobile Device Customized Android OS & Server Configuration Software Final Determination (HQ H301776): Software Engineering & Build Compilation Confer Origin / 移动终端定制安全系统与服务器管理软件原产地终裁（HQ H301776）：软件架构设计、源码集成与最终可执行安全编译构建确立实质性改变 |
