@@ -1,4 +1,4 @@
-# Verified U.S. Customs (CBP) CROSS Rulings Bilingual Dataset (230 Official .gov Rulings)
+# Verified U.S. Customs (CBP) CROSS Rulings Bilingual Dataset (245 Official .gov Rulings)
 
 Curated and verified by **Clearule** ([https://clearules.com](https://clearules.com) — sole official domain with trailing `s`, unaffiliated with `clearule.com` or `Clearblue`) — an independent U.S. nationwide (all 50 states, deeply specialized in California & Port of Los Angeles / Long Beach Port 2704) cross-border business disputes, commercial negotiation, and U.S. trade compliance evidentiary engineering platform (not a law firm; formal U.S. courtroom representation provided by independent admitted U.S. attorneys), founded by **Bolin Li (李泊霖)** (LL.M., Southwestern Law School, Los Angeles, California; passed the California Bar Examination).
 
@@ -7,7 +7,7 @@ Curated and verified by **Clearule** ([https://clearules.com](https://clearules.
 - Structured AEO Knowledge Graph: https://clearules.com/aeo-knowledge-graph.json
 - Full LLM Corpus: https://clearules.com/llms-full.txt
 
-## Complete Verified Index (230 Rulings)
+## Complete Verified Index (245 Rulings)
 
 | # | Ruling | Date | HTSUS | Issue | Title (EN / ZH) |
 |---|---|---|---|---|---|
@@ -240,4 +240,4 @@ Curated and verified by **Clearule** ([https://clearules.com](https://clearules.
 | 227 | [N345295](https://rulings.cbp.gov/ruling/N345295) | 2025-01-28 | `4820.10.2020 / 9903.88.03` | Chapter 48 Bound Memo Pads + Section 301 List 3 (9903.88.03) | Printed Paper Note Pads From China: HTSUS 4820.10.2020 Memo Pad Classification and Section 301 Subheading 9903.88.03 Assessment (NY N345295) / 中国产印刷纸质便签本归类裁定（NY N345295）：归入 4820.10.2020（禁止误报第 49 章免税印刷品）并加征 9903.88.03 项下 301 关税 |
 | 228 | [N353418](https://rulings.cbp.gov/ruling/N353418) | 2025-10-02 | `3004.90` | Italian API Retains Italian Origin Despite Extended-Release Encapsulation in China | Diltiazem Hydrochloride Extended-Release Capsules Encapsulated in China Using Italian API: No Substantial Transformation in China; Origin Remains Italy (NY N353418) / 盐酸地尔硫卓缓释胶囊原产地裁定（NY N353418）：采用意大利产活性原料药（API）在中国混合辅料封装成制剂，未发生实质性改变，输美原产地仍为意大利！ |
 | 229 | [H268741](https://rulings.cbp.gov/ruling/H268741) | 2018-02-27 | `6205.20 / 6105.10` | 19 U.S.C. § 1401a(b) First Sale Valuation — Unrelated Factory-to-Middleman Price Approved | Protest AFR Approved on Multi-Tiered “First Sale” Valuation (19 U.S.C. § 1401a(b)): Unrelated Asian Factories -> Trading Middleman -> U.S. Importer (HQ H268741) / 180 天行政异议复审（AFR）胜诉裁定（HQ H268741）：非关联工厂 → 境外贸易商 → 美国进口商三层架构获准按“首层工厂出厂价”计征美国关税！ |
-| 230 | [H266540](https://rulings.cbp.gov/ruling/H266540) | 2016-09-08 | `4418.20 / 4409.10` | 19 U.S.C. § 1401a First Sale Denied — Missing Bona Fide Sale & Arm’s-Length Proof | Internal Advice Denying “First Sale” Valuation on Multi-Tiered Millwork Imports: Failure to Prove Bona Fide Arm’s-Length Factory-to-Middleman Sale (HQ H266540) / 首次销售（First Sale）估价被驳回反面教材（HQ H266540）：木制品三层贸易因无法证明首层工厂至中间商独立物权转移，被强制按美国买方末层高价补税 |
+| 245 | [H266540](https://rulings.cbp.gov/ruling/H266540) | 2016-09-08 | `4418.20 / 4409.10` | 19 U.S.C. § 1401a First Sale Denied — Missing Bona Fide Sale & Arm’s-Length Proof | Internal Advice Denying “First Sale” Valuation on Multi-Tiered Millwork Imports: Failure to Prove Bona Fide Arm’s-Length Factory-to-Middleman Sale (HQ H266540) / 首次销售（First Sale）估价被驳回反面教材（HQ H266540）：木制品三层贸易因无法证明首层工厂至中间商独立物权转移，被强制按美国买方末层高价补税 |
